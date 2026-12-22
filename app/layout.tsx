@@ -49,7 +49,7 @@ export const metadata: Metadata = {
 };
 
 // Root layout serves /blog/* routes (English-only SEO content).
-// Do NOT read request headers here â€” any call to headers() makes every
+// Do NOT read request headers here — any call to headers() makes every
 // page dynamic, killing ISR and producing Cache-Control: private/no-store
 // which prevents Googlebot from indexing.
 const orgSchema = {

@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      // Tenant mini-site routes are disabled â€” disallow so any previously-indexed
+      // Tenant mini-site routes are disabled — disallow so any previously-indexed
       // /s/ pages are removed from search results.
       disallow: ["/s/"],
     },

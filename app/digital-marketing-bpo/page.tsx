@@ -7,7 +7,7 @@ const CTA_URL = WA("Hi LeadOS, I'd like a free growth audit for digital marketin
 export const metadata: Metadata = {
   title: "Digital Marketing, Web Development & Call Centre Services",
   description:
-    "Meta ads, Google ads, SEO, social media management, website development and a managed call centre team, all connected to an AI CRM that answers every lead. Based in the UAE. Get a free growth audit.",
+    "Meta ads, Google ads, SEO, social media management, website development and a managed call centre team, all connected to an AI CRM that answers every lead. Serving businesses worldwide. Get a free growth audit.",
   alternates: { canonical: URL },
   openGraph: {
     title: "Digital Marketing, Web Development & Call Centre Services | LeadOS",
@@ -61,7 +61,7 @@ const FAQ = [
   { q: "How is this different from a normal marketing agency?", a: "Most agencies stop at the click. We also answer the lead with AI in seconds and follow up with a real person, so the money you spend on ads turns into bookings instead of unanswered messages." },
   { q: "Do I need to use LeadOS CRM?", a: "It is included with our managed plans because it is how we measure results. If you already use another system, tell us during the audit and we will discuss options." },
   { q: "How much does it cost?", a: "It depends on the services, ad budget and team size you need. We give a fixed quote after the free audit. Ad spend is paid directly to Meta and Google, never marked up." },
-  { q: "Which countries and languages do you serve?", a: "We are based in the UAE and work with businesses across the Gulf and beyond. Arabic and English are our core languages, and we can discuss others during scoping." },
+  { q: "Do you work with businesses outside the UAE?", a: "We are headquartered in the UAE and work remotely with businesses in any country and time zone, including the Gulf, Europe, the UK, North America and Australia. Campaigns, reporting and calls are run in English, with Arabic and other languages available on request." },
   { q: "How quickly can we start?", a: "After the audit and sign-off we can usually begin setup within days. The timeline depends on whether you need a new website, new ad creative or both." },
 ];
 
@@ -72,7 +72,7 @@ const schema = [
     name: "LeadOS Digital Marketing & BPO",
     url: URL,
     description: "Digital marketing, web development and managed call centre services connected to an AI CRM.",
-    areaServed: ["United Arab Emirates", "Gulf Cooperation Council"],
+    areaServed: "Worldwide",
     provider: { "@type": "Organization", name: "LeadOS", url: "https://www.myleados.ai" },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
@@ -189,7 +189,7 @@ export default function DigitalMarketingBpoPage() {
               <a className="dmb-btn dmb-b1" href={CTA_URL} target="_blank" rel="noopener noreferrer">Get a free growth audit →</a>
               <a className="dmb-btn dmb-b2" href="#services">See our services</a>
             </div>
-            <p className="dmb-note">Free audit · No contract to start · Based in the UAE</p>
+            <p className="dmb-note">Free audit · No contract to start · Serving clients worldwide</p>
           </div>
 
           <div className="dmb-flow" aria-label="How a lead moves through our system">
@@ -278,6 +278,27 @@ export default function DigitalMarketingBpoPage() {
               <div className="dmb-step" key={t}><h3>{t}</h3><p>{d}</p></div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* GLOBAL */}
+      <section className="dmb-sec" style={{ background: "rgba(255,255,255,.02)" }}>
+        <div className="dmb-w dmb-two">
+          <div>
+            <span className="dmb-eyebrow">Working with overseas clients</span>
+            <h2>Run from the UAE, built for any market</h2>
+            <p className="dmb-lead">You do not need an office next door. We plan, launch and report remotely, and meet you on the channels you already use.</p>
+          </div>
+          <ul className="dmb-list" style={{ marginTop: 0 }}>
+            {[
+              ["Local-market campaigns", "Ads, landing pages and messaging written for your country, your currency and your customers."],
+              ["Your time zone", "Weekly check-ins and reporting scheduled around your working day."],
+              ["Calls and chats covered", "Our call team and AI answer leads while you sleep, so enquiries from any time zone are handled."],
+              ["Simple onboarding", "Everything starts online: a video call, a shared audit, and access to your ad accounts. No travel needed."],
+            ].map(([t, d]) => (
+              <li key={t}><Check /><div><b>{t}</b><span>{d}</span></div></li>
+            ))}
+          </ul>
         </div>
       </section>
 

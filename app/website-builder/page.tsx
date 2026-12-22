@@ -5,7 +5,7 @@ import WebsiteBuilderPage from "./WebsiteBuilderPage";
 const inter = Inter({ subsets: ["latin"], weight: ["400","500","600","700","800","900"], display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Website Builder â€“ LeadOS | Build Your Business Website",
+  title: "Website Builder – LeadOS | Build Your Business Website",
   description:
     "Describe your business and LeadOS builds a complete, professional website in seconds. Free to build. No code, no designers, no agency.",
   openGraph: {
