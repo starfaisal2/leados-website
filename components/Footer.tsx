@@ -74,6 +74,7 @@ export default function Footer() {
                 ["/#meta-brain", "Meta Brain"],
                 ["/#pricing", "Pricing"],
                 ["/auto-seo", "Auto SEO"],
+                ["/digital-marketing-bpo", "Marketing & BPO"],
                 ["/seo", "SEO Guides"],
                 ["/security", "Security"],
               ].map(([href, label]) => (
