@@ -63,6 +63,7 @@ export default function Nav() {
     { href: "/voice-ai", label: t("voiceAi") },
     { href: "/website-builder", label: "Website Builder 🌐" },
     { href: "/auto-seo", label: `Auto SEO ✨` },
+    { href: "/digital-marketing-bpo", label: "Marketing & BPO" },
     { href: "/#pricing", label: t("pricing") },
     { href: "/blog", label: t("blog") },
     { href: "/contact", label: t("contact") },

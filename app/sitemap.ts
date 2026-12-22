@@ -29,6 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/seo`,               lastModified: now, changeFrequency: "weekly",  priority: 0.8 },
     { url: `${BASE}/voice-ai`,          lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/website-builder`,   lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE}/digital-marketing-bpo`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/blog`,              lastModified: now, changeFrequency: "daily",   priority: 0.7 },
     { url: `${BASE}/pricing`,           lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}/about`,             lastModified: now, changeFrequency: "monthly", priority: 0.5 },
