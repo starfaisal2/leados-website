@@ -180,10 +180,10 @@ export default function DigitalMarketingBpoPage() {
           <div>
             <span className="dmb-eyebrow">Digital marketing · Web · Call centre</span>
             <h1>
-              We bring you the leads. <span className="dmb-grad">Then we make sure they get answered.</span>
+              Digital marketing, websites and a call centre team, <span className="dmb-grad">all in one place.</span>
             </h1>
             <p className="dmb-lead">
-              Meta ads, Google ads, SEO, social media, website development and a managed call centre team, all connected to the LeadOS AI CRM. One partner from the first click to the booked appointment.
+              <strong style={{ color: "#f1f5f9" }}>We bring you the leads. Then we make sure they get answered.</strong> Meta ads, Google ads, SEO, social media and web development, with a managed call team and the LeadOS AI CRM following up every enquiry.
             </p>
             <div className="dmb-btns">
               <a className="dmb-btn dmb-b1" href={CTA_URL} target="_blank" rel="noopener noreferrer">Get a free growth audit →</a>
